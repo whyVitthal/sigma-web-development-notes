@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Css selectors</title>
+    <style>
+        /* element selector */
+        div {
+            /* background-color: red; */
+        }
+        /* class selector */
+        .red {
+            background-color: purple;
+        }
+        /* ID selector */
+        #green {
+            background-color: green;
+        }
+        div > p {
+            background-color: purple;
+            color: yellow;
+        }
+        /* descendent selector */
+         div p {
+            background-color: black;
+            color: blue;
+         } 
+             /* Universal selctor */
+         * {
+            margin: 0;
+            padding: 0;
+         }
+         /* Pseudo selectors */
+         a:visited {
+            color: yellow;
+         }
+         a:link {
+            color: black;
+         }
+         a:active {
+            background-color: red;
+         }
+         a:hover {
+            background-color: yellow;
+         }
+         p:first-child {
+            background-color: aqua;
+         }
+
+
+    </style>
+</head>
+<body>
+    <main class="one">
+        <p>i am first</p>
+        <p>i am second</p>
+    </main>
+    <div class="red" >
+        hey ! i am a div
+    </div>
+    <div id="green"> i am vitthal
+        <article>
+        <p>i am a child selector</p>
+    </article>
+    <a href="https://www.google.com">go to google</a>
+    <a href="http://www.netflix.com">go to facebook</a>
+    </div>
+
+</body>
+</html>

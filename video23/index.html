@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>css display property</title>
+</head>
+<style>
+    * {
+        margin: 0;
+        padding: 0;
+    }
+
+    .box {
+        border: 8pt solid green ;
+        /* width: max-content; */
+        display: inline-block;
+        margin: 34px;
+        padding: 45px;
+        width: 344px;
+        /* display: none; */
+        /* display: flex;  */
+        justify-content: center;
+        display: inline-flex;
+
+    }
+    .box1{
+        /* display: none; */
+        /* visibility: hidden; */
+    }
+</style>
+
+<body>
+    <div class="box box1">
+        I am a box
+    </div>
+    <div class="box">also a nice box</div>
+
+
+    <span>i am not a nice box</span>
+</body>
+
+</html>

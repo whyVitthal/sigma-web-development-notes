@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Forms-let's learn it</title>
+</head>
+
+<body>
+    <h2>
+        Tell me about yourself
+    </h2>
+    <form action="/submit.php" method="post">
+
+        <div><label for="username">Enter your usename</label>
+            <input type="text" id="username" name="your name" placeholder="enter your username" autofocus>
+        </div>
+        <div>
+            <input type="radio" id="male" name="gender" value="male">
+            <label for="male">male</label>
+            <input type="radio" id="female" name="gender" value="female">
+            <label for="female">female</label>
+        </div>
+        <div>
+            <input type="checkbox" id="subscibe" name="subsribe" value="yes">
+            <label for="subscibe">subscribe to my channel</label>
+        </div>
+        <div>
+            <label for="comment">enter your comment</label> <br>
+            <textarea id="comment" name="comment" rows="4" cols="50"></textarea>
+        </div>
+        <div>
+<label for="family">choose a family memeber</label>
+            <select name="family" id="family">
+                <option value="mother">mother</option>
+                <option value="father">father</option>
+                <option value="brother">brother</option>
+            
+               
+
+            </select>
+        </div>
+    </form>
+</body>
+
+</html>
