@@ -1,4 +1,4 @@
-td{
+table ,td , tr > th{
     border: 2px solid black;
 }
 caption{
